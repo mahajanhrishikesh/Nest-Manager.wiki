@@ -90,3 +90,51 @@ Dob	"2022-03-15"`
 * **Notes:**
 
   <_API to request a single user should be ready soon._> 
+
+<hr>
+
+**Create Apartment**
+----
+  <_Adds a new apartment into the database_>
+
+* **URL**
+
+  http://localhost:8080/createApartment
+
+* **Method:**
+  
+   `POST` 
+  
+*  **URL Params**
+
+   <_None._>
+
+* **Data Params**
+
+   **Required:**
+ 
+   `apt_no=[number]`
+   `block_no=[number]`
+   `room_count=[number]`
+   `furniture_status=[text]`
+
+   **Optional:**
+ 
+   <_All parameters are compulsory!_>
+
+* **Success Response:**
+  
+  <_No reaction programmed in as of now_>
+
+  * **Code:** 200 <br />
+    **Content:** `{ null }`
+
+* **Sample Call:**
+
+   Object { apt_no: 909, block_no: 9, room_count: 3, furniture_status: "Furnished" }
+
+* **Notes:**
+
+  <_A new apartment's information is fed into the database. Post insertion, database is updated accurately._> 
+
+<hr>
